@@ -1,0 +1,63 @@
+---
+title: "Primeros pasos"
+subtitle: "Qué necesitas para probarlo tú misma"
+toc: true
+toc-depth: 2
+---
+
+No hace falta instalar media docena de aplicaciones ni contratar ningún servicio. Antes de construir una herramienta personalizada para Iván, nos interesa que puedas experimentar directamente con algunas de las posibilidades que tenemos a nuestro alcance.
+
+## 1. Empezar con ChatGPT
+
+Para estas primeras pruebas solo necesitas un móvil, una tableta o un ordenador con conexión a Internet. Para trabajar en el proyecto utilizaremos preferentemente [ChatGPT Desktop](instalar-chatgpt.qmd), la aplicación de escritorio.
+
+| Dispositivo | Qué hacer |
+|---|---|
+| Ordenador | Abre [chatgpt.com](https://chatgpt.com/) en el navegador. Si prefieres una aplicación, puedes instalarla desde la [página oficial de descargas](https://chatgpt.com/es-ES/download/). |
+| Android | Instala la aplicación oficial de ChatGPT desde Google Play, accesible desde la [página de descargas](https://chatgpt.com/es-ES/download/). |
+| iPhone o iPad | Instala la aplicación oficial de ChatGPT desde la App Store, accesible desde la [página de descargas](https://chatgpt.com/es-ES/download/). |
+
+Inicia sesión con tu propia cuenta o crea una si aún no la tienes. Para comenzar, el [plan gratuito](https://help.openai.com/es-es/articles/9275245-chatgpt-free-tier-faq) es suficiente; algunas funciones tienen límites de uso. No es necesario contratar una suscripción para descubrir las posibilidades básicas.
+
+## 2. Antes de probar
+
+En tu perfil, abre **Configuración → Controles de datos**. Si prefieres que tus conversaciones no se utilicen para mejorar los modelos, desactiva la opción correspondiente. Consulta las [instrucciones oficiales sobre privacidad](https://help.openai.com/es-es/articles/7730893-data-controls-in-chatgpt). Esto no significa que la información permanezca exclusivamente en el dispositivo.
+
+En esta fase trabajaremos con ejemplos ficticios, textos de carácter general o materiales que puedan compartirse sin comprometer la privacidad. No necesitamos introducir datos identificativos de Iván ni informes clínicos.
+
+## 3. Tres pruebas sencillas
+
+### Una conversación oral
+
+Abre un chat nuevo y, si está disponible en tu dispositivo, activa el modo de conversación por voz. Concede acceso al micrófono cuando la aplicación lo solicite.
+
+Puedes empezar con algo tan sencillo como:
+
+```text
+Explícame cómo se producen las mareas. Hazlo de manera que pueda entender el concepto un adolescente, sin infantilizarlo. Después, hazme una pregunta cada vez para comprobar qué he comprendido.
+```
+
+Interrumpe, pregunta, pide otra explicación o cambia de tema. Lo importante es experimentar el diálogo y no solo escuchar una respuesta.
+
+### Expresar y organizar ideas
+
+Dicta una explicación improvisada de algo que conozcas bien. Puedes utilizar el dictado del dispositivo o de la aplicación, cuando esté disponible, y pedir:
+
+```text
+Organiza lo que te he dictado, corrige la puntuación y la ortografía sin cambiar mis ideas ni añadir información. Después, muéstrame qué has cambiado.
+```
+
+Comprueba hasta qué punto respeta lo que querías decir. Una corrección automática también puede equivocarse.
+
+### Explicar de otra manera
+
+```text
+Explícame las fuerzas que intervienen en una montaña rusa de bolas de acero. Utiliza ejemplos, un esquema visual y una analogía. Después, propón una actividad práctica sin darme la solución.
+```
+
+Aquí puedes empezar a ver qué distinguiría una herramienta de aprendizaje de un buscador de respuestas: la posibilidad de ajustar la explicación y continuar explorando.
+
+## 4. Qué haremos después
+
+Estas pruebas son para ti, no son todavía el sistema personalizado de Iván ni una prueba clínica. Si te interesa la propuesta, definiremos contigo qué funciones merece la pena integrar, qué controles deben existir y cómo verificaremos que funcionan.
+

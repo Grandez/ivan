@@ -1,0 +1,104 @@
+/* css styles */
+
+/* Hide the IASI status badge for Proyecto Ivan. */
+.navbar-brand::after {
+  display: none !important;
+}
+
+/* Project Ivan: full-viewport thinking machine wallpaper. */
+body {
+  min-height: 100vh;
+  background-color: #f5efe2;
+  --ivan-wallpaper-veil: 0.35;
+  background-image: linear-gradient(rgba(245, 240, 228, var(--ivan-wallpaper-veil)), rgba(245, 240, 228, var(--ivan-wallpaper-veil))), url("resources/images/sculpture_01.jpg"), url("resources/images/thinking-machine.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Pale translucent reading surfaces over the illustration. */
+#quarto-document-content {
+  background: rgba(255, 253, 247, 0.88);
+  border-radius: 0.5rem;
+  padding: 1.5rem clamp(1.25rem, 3vw, 2.75rem);
+  box-shadow: 0 2px 24px rgba(55, 62, 65, 0.10);
+}
+
+#TOC {
+  background: rgba(255, 253, 247, 0.91);
+  border-radius: 0.35rem;
+  padding: 0.75rem;
+}
+
+/* The opening message is written directly over the wallpaper. */
+body:has(#quarto-content.page-layout-full) #quarto-document-content {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.ivan-cover-message {
+  position: fixed !important;
+  inset: auto !important;
+  top: 57vh !important;
+  left: clamp(0.5rem, 2vw, 2rem) !important;
+  transform: translateY(-50%);
+  z-index: 1100 !important;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  color: rgba(245, 240, 228, 0.78) !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 3.2vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  text-shadow: 0 2px 6px #000, 0 3px 20px #000;
+  pointer-events: none;
+}
+
+.ivan-cover-message .ivan-cover-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+
+.ivan-cover-message .ivan-cover-emoji {
+  writing-mode: horizontal-tb;
+  transform: none;
+  line-height: 1;
+  font-family: "Segoe UI Emoji", sans-serif;
+}
+
+/* Native JavaScript wallpaper/document switch. */
+.ivan-view-toggle {
+  position: fixed;
+  top: calc(var(--ivan-header-bottom, 180px) + 0.75rem);
+  right: 0.75rem;
+  z-index: 1200;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.35rem;
+  background: rgba(30, 30, 30, 0.76);
+  color: #f5f0e4;
+  font: 600 0.9rem/1.2 system-ui, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
+}
+
+.ivan-view-toggle:hover,
+.ivan-view-toggle:focus-visible {
+  background: rgba(30, 30, 30, 0.96);
+  color: #fff;
+}
+
+body.ivan-background-only {
+  --ivan-wallpaper-veil: 0;
+}
+
+body.ivan-background-only #quarto-content,
+body.ivan-background-only .nav-footer,
+body.ivan-background-only #quarto-margin-sidebar {
+  visibility: hidden !important;
+}

@@ -1,0 +1,366 @@
+---
+title: "Informe técnico"
+subtitle: "Project Ivan - v0.2"
+toc: true
+toc-depth: 3
+---
+
+## 1. Resumen ejecutivo
+
+**Nuestro objetivo es crear una herramienta personalizada de aprendizaje asistido con inteligencia artificial (IA) para Iván, bajo la dirección de Maite si acepta la propuesta, incorporando todas las limitaciones, salvaguardas, controles y medidas de seguridad necesarias.** Estudiaremos cómo construirla: qué funciones integrar, qué desarrollo específico merece la pena, qué límites establecer y cómo verificar su utilidad, seguridad y adecuación antes de utilizarla.
+
+La premisa fundamental es distinguir **la adquisición de habilidades de lectoescritura** del **acceso a conocimientos que pueden presentarse también por medios orales, visuales e interactivos**. Ambos objetivos pueden coexistir. Las ayudas de accesibilidad no tienen por qué sustituir el trabajo específico de lectura; pueden facilitar el acceso a otros aprendizajes mientras se mantiene dicho trabajo conforme a las indicaciones de los profesionales.
+
+La solución podrá combinar herramientas de accesibilidad existentes, configuración de un tutor conversacional y componentes de desarrollo propio, sujetos a reglas pedagógicas, revisión humana, protección de datos y seguridad desde el diseño. Partiremos de los medios más sencillos y solo añadiremos funciones cuyo valor pueda justificarse. Una configuración personalizada y verificada puede ser una solución de ingeniería válida sin necesidad de desarrollar un modelo nuevo.
+
+El resultado buscado no es una mejora clínica demostrada de la dislexia, sino saber si determinadas ayudas resultan útiles, aceptables y sostenibles para Iván en tareas concretas de aprendizaje.
+
+**Primera decisión solicitada a Maite:** aceptar, si lo considera oportuno, la interlocución y dirección del proyecto; definir junto con Iván los objetivos y límites de la herramienta y autorizar, cuando proceda, una prueba limitada. No se solicita aprobar de antemano una tecnología, contratar servicios ni compartir información clínica.
+
+## 2. Contexto e hipótesis inicial
+
+Este documento no presupone disponer de la historia clínica, la evaluación psicopedagógica, el curso escolar, la edad exacta, el perfil lector ni las intervenciones actuales de Iván. Si fueran relevantes para una decisión posterior, Maite determinará qué información funcional mínima conviene conocer, sin necesidad de compartir informes completos.
+
+| Categoría | Contenido |
+|---|---|
+| Observación comunicada | Iván disfruta de que su madre le lea. |
+| Hipótesis exploratoria | Quizá desee utilizar el canal oral también para acceder a contenidos de su interés en otros contextos. |
+| Explicaciones alternativas | El contenido, la compañía, el vínculo afectivo, la comodidad, el contexto u otras preferencias. |
+| Verificación pertinente | Preguntarle qué disfruta, ofrecer alternativas opcionales y observar su experiencia sin invadir su intimidad. |
+| Lo que no puede inferirse | Diagnóstico, gravedad, estilo de aprendizaje fijo, nivel intelectual, causas de sus dificultades ni eficacia de una intervención. |
+
+La lectura compartida tiene valor por sí misma. El tutor nunca debe suplantar la voz de Maite, simular su personalidad ni intentar sustituir la relación madre-hijo. Si la tecnología facilita la exploración autónoma, esa es una finalidad distinta.
+
+## 3. Principios rectores
+
+1. **Dirección humana.** Maite decide el alcance del proyecto y autoriza cada fase, respetando las competencias de los profesionales y la participación de Iván.
+2. **Complementariedad.** No se retiran adaptaciones, apoyos ni intervenciones existentes para probar el sistema. No se cuestiona su conveniencia desde la ingeniería.
+3. **Interés y autonomía del menor.** Iván puede elegir temas, modos de interacción, pausas, solicitar ayuda o dejar la actividad.
+4. **No medicalización.** La herramienta no diagnostica, trata, prescribe ni evalúa clínicamente. No es un dispositivo de terapia autónoma.
+5. **Accesibilidad sin estigmatización.** No reducir artificialmente la exigencia intelectual por la dificultad de acceso a un texto. Separar complejidad conceptual, complejidad lingüística y formato.
+6. **Adecuación individual.** No imponer un supuesto estilo auditivo fijo. Las preferencias pueden variar entre tareas.
+7. **Ingeniería antes que tecnología.** Ingeniería → metodología → herramientas → IA. La elección del modelo viene después de comprender la necesidad y definir el criterio de éxito.
+8. **Resultados verificables, reproducibles en lo razonable, trazables y auditables.** Documentar versiones, materiales, tareas, medidas y decisiones. La salida de un modelo generativo puede variar; no prometer reproducibilidad exacta.
+9. **Proporcionalidad.** Si un lector de voz resuelve el problema, no hay necesidad de utilizar un modelo generativo.
+10. **Privacidad y seguridad desde el diseño.** Incorporar limitaciones, salvaguardas, controles y medidas de seguridad en la arquitectura, la configuración, las pruebas y la operación. No recopilar datos por si acaso; limitar exposición, dependencia y riesgos. La verificación de estos controles es condición previa a cualquier uso con Iván.
+
+## 4. Estado de la evidencia: qué sabemos y qué no
+
+### 4.1. Intervención específica
+
+Una revisión con metaanálisis de ensayos aleatorizados en población infantil y adolescente con dificultades lectoras encontró respaldo para la enseñanza sistemática de las correspondencias entre grafemas y sonidos en los estudios analizados [1]. Este resultado pertenece al ámbito de las intervenciones específicas de lectura y escritura; no demuestra que un tutor generativo sea equivalente a ellas. Es una revisión de 2014, con los límites de los estudios y lenguas incluidos, no una revisión exhaustiva actualizada.
+
+Las decisiones sobre evaluación, intervención individual y objetivos específicos de lectoescritura corresponden a los profesionales apropiados. Nuestro sistema no debe improvisar ejercicios terapéuticos, alterar su programa ni interpretar errores como síntomas.
+
+### 4.2. Accesibilidad y lectura asistida
+
+Wood y colaboradores revisaron herramientas de conversión de texto a voz y lectura en voz alta en estudiantes con dificultades lectoras [2]. Sus resultados respaldan explorar estos apoyos para la comprensión, aunque existe heterogeneidad entre estudios y no puede asumirse un beneficio uniforme para cada persona, idioma y tarea.
+
+La tecnología puede permitir escuchar un texto mientras se sigue visualmente, escuchar por fragmentos, volver atrás o ajustar la velocidad. Conviene distinguir comprender un texto mediante una ayuda de acceso, mejorar la capacidad de leerlo independientemente y aprender un concepto presentado oralmente. Una mejora en uno no demuestra automáticamente una mejora en los otros.
+
+### 4.3. IA generativa y aprendizaje
+
+La IA generativa puede crear explicaciones reformuladas, ejemplos, preguntas y secuencias de pistas. Sin embargo, la capacidad técnica de producir estos recursos no equivale a eficacia educativa probada.
+
+Un estudio de Bastani y colaboradores sobre matemáticas en secundaria advierte que rendir mejor mientras se dispone de IA no garantiza aprender mejor después; el acceso sin límites puede perjudicar la adquisición independiente de habilidades [3]. Los diseños guiados redujeron parte del problema en ese contexto. No es un estudio sobre dislexia y no debe extrapolarse como prueba de eficacia para Iván.
+
+De ahí la necesidad de diseñar un tutor que ayude a comprender y razonar, no a obtener una respuesta automáticamente.
+
+| Proposición | Estado en este borrador | Consecuencia |
+|---|---|---|
+| Existen intervenciones específicas respaldadas por investigación | Evidencia previa, dependiente de la intervención | Preservar el trabajo profesional. |
+| La lectura en voz alta puede facilitar la comprensión en algunas tareas | Respaldo de metaanálisis; resultados variables | Explorar opciones accesibles y medir su utilidad. |
+| Un tutor multimodal puede generar ayuda a demanda | Capacidad tecnológica, dependiente de implementación | Probar primero fiabilidad y adecuación. |
+| Un tutor generativo personalizado beneficiará a Iván | Hipótesis no demostrada | Piloto limitado, sin promesas. |
+| El sistema mejorará su dislexia | No establecido; no es el objetivo de este proyecto | No formular esa pretensión. |
+
+Esta revisión es preliminar y narrativa, no sistemática. Antes de utilizar ejercicios específicos, convendría ampliar la búsqueda bibliográfica sobre adolescentes, lengua española, accesibilidad y evaluación del aprendizaje con apoyo tecnológico.
+
+## 5. Qué aporta la personalización
+
+Una aplicación convencional puede narrar un texto o proporcionar un conjunto predefinido de ejercicios. Un asistente generativo ofrece una posibilidad adicional: cambiar la forma de presentar el mismo contenido según el diálogo en curso.
+
+| Dimensión | Posibilidad técnica | Límite |
+|---|---|---|
+| Modalidad | Texto, audio, imágenes explicativas y respuestas orales | Calidad y seguridad dependen del producto. |
+| Presentación | Fragmentos, glosario, ejemplos y esquemas | No alterar los hechos ni simplificar en exceso. |
+| Interacción | Preguntas propias y pistas graduadas | No resolver automáticamente tareas evaluadas. |
+| Personalización | Preferencias de ritmo, presentación y temas | No construir un perfil clínico inferido. |
+| Adaptación | Ajustar dificultad de la explicación según respuestas | Cambio reversible; no basarse en un error aislado. |
+| Memoria | Recuperar objetivos o temas autorizados | No guardar conversaciones completas ni datos sensibles por defecto. |
+| Evaluación | Preguntas de comprensión y transferencia | No equivale a evaluación diagnóstica ni certificación escolar. |
+
+La personalización requiere una configuración funcional explícita y revisable. No requiere entrenar desde cero un modelo ni introducir expedientes médicos.
+
+## 6. Casos de uso ilustrativos
+
+Los ejemplos son hipotéticos. No presuponen intereses ni necesidades concretas de Iván.
+
+**A. Descubrir un tema por curiosidad.** Iván elige, por ejemplo, cómo funcionan las mareas. Selecciona escuchar una explicación breve, solicita un dibujo, pregunta qué tiene que ver la Luna y formula con sus palabras lo que ha comprendido. El tutor vuelve a explicar un punto. Un adulto comprueba periódicamente la exactitud de los materiales.
+
+**B. Acceso a un texto de estudio.** Maite o el profesional correspondiente selecciona un fragmento autorizado. El sistema lo presenta íntegro, con opción de audio, velocidad ajustable y foco visual; el resumen y las definiciones se muestran como capas adicionales identificadas, sin sustituir el original. Iván responde preguntas sobre las ideas centrales, oralmente si prefiere. La evaluación de comprensión se distingue de cualquier prueba de lectura o escritura.
+
+**C. Resolver una duda.** Ante una pregunta de matemáticas o ciencias, el tutor ofrece primero una pista. Puede proponer un ejemplo similar. Evita entregar una solución lista para presentar como propia. Después, se comprueba la comprensión mediante un ejemplo nuevo.
+
+**D. Escritura asistida.** En una actividad cuyo objetivo sea expresar ideas, puede explorarse el dictado y la organización de un borrador, si es compatible con el ejercicio. Si el objetivo es practicar ortografía, el sistema no corregirá automáticamente aquello que se pretende trabajar sin la aprobación profesional correspondiente.
+
+**E. Lectura compartida.** Iván y Maite pueden elegir una lectura y comentar juntos aquello que les interese. Si lo desean, una herramienta podría generar preguntas adicionales sobre un fragmento autorizado. El valor de estar juntos no se cuantifica ni sustituye por interacción con una máquina.
+
+## 7. Herramientas disponibles en español: inventario inicial
+
+| Herramienta | Función y posible papel | Qué verificar antes de usarla |
+|---|---|---|
+| Lector inmersivo de Microsoft Word [4] | Lectura en voz alta, seguimiento de palabras, opciones de espaciado y foco. Candidato inicial para acceso a textos. | Edición y plataforma; voces disponibles en español, uso de servicios remotos y configuración. |
+| Android: Enunciar selección [5] | Lectura de texto accesible desde aplicaciones y páginas compatibles. | Dispositivo, versión, motores de voz, funcionamiento sin conexión y compatibilidad real. |
+| Dytective [6] | Actividades adaptativas de lectoescritura en castellano. El proveedor diferencia estimulación y cribado. | Adecuación a edad y objetivos, evidencias originales, acceso y coordinación profesional; no utilizar el cribado como diagnóstico. |
+| Asistente conversacional generativo | Reformular explicaciones, diálogo, pistas, ejemplos y preguntas; eventualmente voz. ChatGPT es un candidato, no una decisión adoptada. | Edad mínima, autorización, privacidad, exactitud en español, voz, controles y términos vigentes [7]. |
+| Solución local a medida (opcional) | Componer un lector, materiales aprobados, reglas y un modelo local; permite explorar mayor control sobre flujos de datos. | Calidad del español y audio, seguridad, instalación, latencia, mantenimiento y telemetría. |
+
+No hay todavía una comparación práctica de calidad, costes ni facilidad de uso en los dispositivos de Iván. Las funciones documentadas por fabricantes no son por sí mismas pruebas independientes de eficacia. Habrá que evaluar Dytective a partir de sus publicaciones originales y con criterio profesional antes de incorporarlo.
+
+**Orden de experimentación:** herramientas de acceso existentes → comparación con apoyo generativo controlado → desarrollo específico únicamente si existe una necesidad no cubierta.
+
+## 8. Arquitectura funcional propuesta
+
+```text
+Iván: elección de tema / pregunta / modalidad
+  ↓
+Interfaz accesible (texto, voz, navegación sencilla)
+  ↓
+Orquestador de tareas y reglas aprobadas por Maite
+  ├─ materiales autorizados y verificables
+  ├─ lector de voz y otras ayudas
+  ├─ modelo generativo, cuando sea necesario
+  └─ preguntas y pistas con reglas de aprendizaje
+  ↓
+Respuesta o actividad → revisión humana y registro mínimo
+```
+
+Maite conserva el control sobre la configuración, los materiales, las métricas y la autorización del siguiente paso. No es necesaria una base de conocimientos clínica. Un prototipo puede comenzar con textos ficticios o públicos y no requerir ningún dato personal de Iván.
+
+### 8.1. Requisitos funcionales
+
+| ID | Requisito | Verificación propuesta |
+|---|---|---|
+| RF01 | Selección explícita de modalidad y velocidad | Prueba del control y su reversibilidad. |
+| RF02 | Pausar, repetir y volver al original | Comprobar navegación y conservación de contenido. |
+| RF03 | Explicar con distintos ejemplos sin modificar los hechos | Contrastar salidas contra material aprobado. |
+| RF04 | Graduar pistas y evitar respuestas listas para entregar | Probar solicitudes directas e indirectas. |
+| RF05 | Distinguir fuentes de explicaciones generadas | Comprobar atribución e incertidumbre. |
+| RF06 | Interrumpir o cambiar de actividad libremente | Ensayar salida inmediata sin penalización. |
+| RF07 | Permitir revisión adulta sin vigilancia intrusiva | Registro mínimo y comprensible. |
+| RF08 | Eliminar o reiniciar preferencias autorizadas | Prueba de supresión y restablecimiento. |
+
+### 8.2. Requisitos no funcionales
+
+- Comprensibilidad y control para Iván, con lenguaje respetuoso y apropiado a su edad.
+- Protección de datos, cifrado cuando corresponda, accesos restringidos y ausencia de servicios innecesarios.
+- Fiabilidad factual, comprobación de fuentes, seguridad de las respuestas y adecuación pedagógica.
+- Disponibilidad razonable, sin fomentar uso continuo.
+- Configuración versionada, costes identificados y posibilidad de abandonar un proveedor.
+- Mantenimiento asumible para la familia, sin trasladar a Maite una carga técnica excesiva.
+
+### 8.3. Reglas operativas del tutor (especificación inicial)
+
+- Actúa como guía de aprendizaje, no como profesional sanitario, amigo íntimo ni sustituto de un adulto.
+- Pregunta qué objetivo tiene la actividad y qué formato prefiere Iván.
+- Ofrece una explicación breve y ampliable, sin infantilizar. Comprueba los hechos y admite lo que no sabe.
+- En ejercicios de razonamiento, ofrece pistas antes de soluciones y pide al estudiante explicar su idea con sus palabras.
+- Mantén accesible el texto original autorizado. Distingue la adaptación de la fuente.
+- No infieras capacidades clínicas, emociones ocultas ni diagnósticos a partir de respuestas o voz.
+- No solicites dirección, centro escolar, datos médicos, fotos ni ubicación.
+- No pidas secretos ni fomentes dependencia emocional. Ante contenido delicado, evita asesoramiento clínico y remite a un adulto de confianza de forma adecuada.
+- Permite detener la actividad y respeta la decisión.
+- Si no puedes responder de manera fiable y apropiada, detén la generación y pide revisión humana.
+
+Estas instrucciones son una capa de diseño. Se complementan con controles de plataforma, revisión adulta y pruebas; no garantizan por sí solas el cumplimiento.
+
+## 9. Gobierno del proyecto
+
+| Rol | Responsabilidad propuesta |
+|---|---|
+| **Maite, directora (si acepta)** | Define objetivos y alcance en diálogo con Iván; autoriza materiales, herramientas y fases; asegura la coordinación pertinente; decide continuar, modificar o detener. |
+| Iván, protagonista | Expresa preferencias, elige actividades y participa voluntariamente; puede rechazar o abandonar el proyecto. |
+| Profesionales actuales, cuando proceda | Conservan sus competencias; orientan sobre compatibilidad y objetivos de lectura o aprendizaje que les correspondan. No reciben nuevas obligaciones sin acuerdo. |
+| Javier, responsable técnico propuesto | Investigación tecnológica, especificación, prototipos con datos ficticios, pruebas, documentación, formación básica y soporte acordado. |
+| IA | Instrumento de apoyo. No tiene autoridad clínica, pedagógica ni decisoria. |
+
+La condición de psiquiatra de Maite no implica atribuirle automáticamente una función clínica respecto de su propio hijo. La dirección del proyecto es familiar y organizativa; las decisiones profesionales independientes deben respetarse.
+
+No se prevé actuar en nombre de Iván ni contactar al centro escolar o a sus profesionales sin el acuerdo previo correspondiente.
+
+## 10. Propuesta de piloto individual
+
+### 10.1. Pregunta de evaluación
+
+En una tarea educativa elegida por Iván y aprobada por Maite, ¿añadir herramientas de accesibilidad y, si procede, apoyo generativo guiado mejora el acceso a contenidos o la comprensión, sin incrementar de manera inaceptable el esfuerzo, la frustración, la dependencia ni los riesgos?
+
+Es una evaluación práctica individual y exploratoria, no un ensayo clínico. No permite establecer causalidad general ni demostrar eficacia sobre la dislexia.
+
+### 10.2. Fases y puertas de decisión
+
+| Fase | Actividad | Salida/decisión |
+|---|---|---|
+| 0. Acuerdo | Conversación Maite–Iván; delimitar necesidad, reglas, apoyos que se mantienen y datos estrictamente necesarios. | Autorización y aceptación voluntaria, o cierre. |
+| 1. Preparación técnica | Selección de una herramienta sencilla; test con contenido ficticio. | Maite revisa demo, idoneidad y privacidad. |
+| 2. Referencia | Observar algunas tareas ordinarias equivalentes con apoyos habituales, sin retirarlos. | Seleccionar métricas y fijar criterios antes del piloto. |
+| 3. Accesibilidad | Probar ayudas de lectura y/o escucha adicionales en actividades voluntarias. | Valorar si ya son suficientes. |
+| 4. Tutor guiado | Solo si aporta una función nueva: preguntas, explicaciones o pistas sobre materiales aprobados. | Medir utilidad incremental y revisar errores. |
+| 5. Evaluación | Comparar tareas similares y realizar alguna comprobación posterior de comprensión. | Continuar, ajustar, optar por ayudas sencillas o cerrar. |
+
+Calendario orientativo: cuatro a seis semanas si Maite e Iván quieren realizar todas las fases, sin prescribir frecuencia de sesiones. Se puede reducir, ampliar o terminar antes. No introducir actividades adicionales si crean una carga o interferencia con apoyos existentes.
+
+### 10.3. Diseño comparativo
+
+Usar tareas comparables en longitud, tema y complejidad, preferiblemente no idénticas para evitar memorización. Identificar cuándo se usa cada apoyo:
+
+- A: apoyos habituales.
+- B: apoyos habituales + ayuda de accesibilidad adicional.
+- C: apoyos habituales + ayuda de accesibilidad + tutor generativo guiado.
+
+Comparar B con A para la ayuda de acceso y C con B para valorar la contribución incremental de la IA. Alternar el orden de tareas comparables cuando sea viable, sin privar de ajustes necesarios. Los resultados estarán expuestos a efectos de práctica, novedad, dificultad de materiales, cansancio, contexto y evolución ordinaria.
+
+Las comprobaciones de comprensión posterior se realizan sin pistas generativas, pero manteniendo los ajustes de accesibilidad necesarios. Cuando una habilidad concreta de lectura deba evaluarse sin una ayuda específica, esa decisión y evaluación serán responsabilidad profesional.
+
+### 10.4. Indicadores
+
+| Indicador | Registro posible | Interpretación |
+|---|---|---|
+| Comprensión inmediata | Aciertos sobre 4–6 preguntas equivalentes, con rúbrica previa | Mide el contenido en esa tarea, no inteligencia ni habilidad lectora general. |
+| Retención/transferencia | Una actividad diferente o explicación del concepto más adelante | Reduce confusión entre respuesta copiada y aprendizaje. |
+| Autonomía funcional | Ayudas que solicita y necesidad de acompañamiento | No penalizar apoyos necesarios. |
+| Experiencia de Iván | Valoración voluntaria breve (fácil/neutral/difícil, útil/no útil) | Priorizar su opinión; no inferir estados clínicos. |
+| Esfuerzo | Tiempo aproximado y esfuerzo percibido, si desea registrarlo | Interpretar con dificultad del material y contexto. |
+| Fiabilidad | Errores relevantes corroborados, respuestas inseguras e incidencias | Un error grave puede exigir pausa inmediata. |
+| Carga familiar | Tiempo de preparación y supervisión | Valorar sostenibilidad. |
+
+Seleccionar solo dos o tres indicadores principales junto con Iván y Maite, y usar fiabilidad y seguridad como condiciones transversales. Las preguntas y rúbricas deben prepararse o verificarse de forma independiente de las respuestas del tutor.
+
+### 10.5. Criterios de decisión
+
+Antes de empezar, fijar por escrito qué cambio sería suficientemente útil para Iván (por ejemplo, mayor comprensión de temas comparables o menor esfuerzo con comprensión conservada). No establecer arbitrariamente un porcentaje clínico de mejora.
+
+- **Continuar:** aceptación de Iván, utilidad observada de forma repetida, ausencia de incidencias graves y carga aceptable.
+- **Ajustar:** beneficio incierto, errores corregibles o preferencias que aconsejan otra modalidad.
+- **Volver a una ayuda sencilla:** la IA no añade valor sobre B.
+- **Detener:** Iván no desea seguir, hay interferencia con apoyos actuales, malestar persistente, uso dependiente, riesgo de privacidad o respuestas gravemente incorrectas/inadecuadas.
+
+La decisión final corresponde a Maite con Iván y, cuando proceda, con los profesionales que le acompañen.
+
+## 11. Seguridad, salvaguardas, protección del menor y datos
+
+La seguridad es un requisito del producto, no una fase posterior. Cada función deberá contar con límites de acceso, controles apropiados a la edad, medidas de privacidad, verificación previa y una vía de interrupción o revisión humana. Ninguna instrucción dirigida al modelo sustituye estos controles. No se incorporarán funciones cuyo riesgo residual no resulte aceptable para Maite y los responsables pertinentes.
+
+La orientación de UNESCO [8] y UNICEF [9] sitúa la autonomía humana, la protección de datos, la adecuación a la edad y la supervisión entre las prioridades de una IA educativa responsable.
+
+En España, si se realizan tratamientos de datos sujetos a normativa, hay que atender al RGPD y a la Ley Orgánica 3/2018, especialmente su artículo 7 sobre consentimiento de menores [10]. Deben diferenciarse la autorización familiar, la voluntad del menor, la base jurídica del tratamiento y las edades mínimas y condiciones contractuales de cada servicio. Los datos de salud tienen protección reforzada. El alcance concreto deberá revisarse antes de pasar de una actividad doméstica a una aplicación con proveedores, terceros o centro educativo.
+
+### 11.1. Política propuesta de minimización
+
+- No enviar expedientes, diagnósticos, grabaciones de voz, historias personales, nombre completo, dirección ni identificadores escolares a un servicio externo por defecto.
+- Para prototipos utilizar datos sintéticos, textos públicos o autorizados y un alias sin identificadores. Considerar que un seudónimo no anonimiza por sí solo.
+- No almacenar audio ni transcripciones completas para evaluar el piloto; evitar conservar contenidos privados libremente escritos o expresados por Iván.
+- Si se usa un modo de voz, comprobar si el audio se envía al proveedor, su política de conservación y si existe una alternativa local. Explicarlo antes de habilitarlo.
+- Revisar términos de edad, autorización parental, publicidad, perfilado, entrenamiento con datos, subencargados, eliminación y transferencias. Descartar herramientas que no satisfagan los requisitos acordados.
+- Ante un uso directo de ChatGPT, comprobar las condiciones europeas aplicables y los requisitos de edad [7]. Si no cumple la edad mínima, no abrirle una cuenta ni facilitar el acceso directo; cualquier actividad mediante un adulto deberá ser apropiada y respetar las condiciones.
+- Evitar integraciones con correo, contactos, redes sociales y navegación abierta.
+- Guardar solo métricas mínimas localmente, bajo control de Maite. Proponer revisión y eliminación al término del piloto, salvo conservación justificada y acordada.
+- No usar modelos locales como sinónimo automático de privacidad: revisar conectividad, telemetría, permisos, actualizaciones, copias de seguridad y seguridad física.
+- No compartir resultados ni convertirlos en publicación o caso de estudio sin una decisión separada y autorizaciones pertinentes.
+
+### 11.2. Registro de riesgos
+
+| Riesgo | Control previsto | Señal de actuación |
+|---|---|---|
+| Información errónea o inventada | Material aprobado, contraste y límites de incertidumbre | Error relevante: revisar; grave: detener. |
+| Dependencia o delegación del razonamiento | Pistas, explicación propia, límites de uso acordados | Respuestas copiadas o dificultad creciente sin tutor. |
+| Interferencia con los apoyos actuales | Delimitación previa y coordinación | Resolver incompatibilidades antes de continuar. |
+| Frustración/infantilización | Adaptación reversible y control por Iván | Rechazo, molestia o pérdida de interés. |
+| Contenido inadecuado | Configuración por edad, pruebas y revisión | Exposición grave: detener y revisar. |
+| Pérdida de privacidad | Datos mínimos, sin historial innecesario, control de accesos | Incidente: suspender, contener y analizar. |
+| Confusión afectiva con el asistente | Identidad explícita de herramienta, sin simulación de personas reales | Peticiones de secreto, sustitución de relaciones o dependencia. |
+| Sobrecarga de Maite | Operación sencilla, revisión proporcionada y soporte técnico | Si la carga excede el beneficio, reducir o cerrar. |
+
+## 12. Entregables y trazabilidad
+
+1. Acta breve de objetivos, límites, requisitos de seguridad y criterios acordados.
+2. Inventario de herramientas y matriz de selección (idioma, accesibilidad, privacidad, seguridad, coste, soporte).
+3. Prototipo de la herramienta personalizada, demostrado y probado inicialmente con datos ficticios, incluidos los controles y medidas de seguridad.
+4. Configuración de tutor, si se justifica, con instrucciones versionadas y batería de pruebas.
+5. Materiales autorizados y rúbricas de comprensión.
+6. Registro mínimo del piloto, con decisiones y motivos.
+7. Informe final de utilidad individual y recomendaciones de continuidad o cierre, sin afirmaciones clínicas.
+
+### Registro mínimo de sesiones (plantilla)
+
+| Fecha | Código de tarea | Condición A/B/C | Resultado principal | Percepción voluntaria | Incidencia/decisión |
+|---|---|---|---|---|---|
+| — | — | — | — | — | — |
+
+Registro técnico separado: versión y configuración de la herramienta, identificador del material, versión de rúbrica, cambios aprobados y resultado de pruebas. No incluir contenido personal en repositorios, servicios externos o registros técnicos compartidos.
+
+### Aceptación técnica antes de una prueba real
+
+- [ ] Maite aprueba finalidad, herramienta, materiales y límites.
+- [ ] Iván quiere probarla y entiende que puede parar.
+- [ ] La solución es adecuada a edad y cumple condiciones de uso.
+- [ ] Se han verificado flujos de datos, privacidad y eliminación.
+- [ ] Funciona en español y en los dispositivos elegidos.
+- [ ] Se han ensayado errores, peticiones de respuestas directas, cambios de modalidad y salida.
+- [ ] Se han verificado fuentes y preguntas con material ficticio.
+- [ ] Existe una vía sencilla de pausa y revisión humana.
+
+## 13. Preguntas iniciales para Maite e Iván
+
+No son un cuestionario clínico ni requieren respuesta inmediata.
+
+**A Maite**
+
+- ¿Te parece razonable explorar esta vía? ¿Qué función convendría descartar o priorizar?
+- ¿Hay herramientas o ajustes que ya utiliza y que debamos conservar?
+- ¿Existe alguna necesidad concreta donde un apoyo adicional podría tener sentido, sin interferir con el trabajo actual?
+- ¿Qué resultado y qué riesgos te preocuparían más? ¿Qué criterios pondrías para detener la prueba?
+- ¿Qué nivel de supervisión y condiciones de privacidad consideras aceptables?
+- ¿Te gustaría asumir la dirección, en caso de que exista un proyecto? ¿Con qué alcance?
+
+**A Iván, solo si él quiere**
+
+- ¿Sobre qué cosas te gusta aprender o hablar?
+- Cuando te leen algo, ¿qué es lo que más disfrutas?
+- ¿Te apetecería escuchar una explicación, leerla, verla dibujada o combinar varios modos?
+- ¿Qué te ayudaría y qué te resultaría pesado o innecesario?
+- ¿Hay alguna cosa que te gustaría poder investigar por tu cuenta?
+- ¿Cómo te gustaría decir que una herramienta no te sirve o que prefieres dejarla?
+
+No convertir estas preguntas en una prueba ni registrar más respuestas de las necesarias.
+
+## 14. Conclusión
+
+Nuestro proyecto no es crear una nueva terapia ni sustituir a quien ya acompaña a Iván. Queremos crear una herramienta adicional, diseñada específicamente para él, con la suficiente personalización para que su modo de acceso al conocimiento no constituya una barrera innecesaria, e incorporando todas las limitaciones, salvaguardas, controles y medidas de seguridad necesarias.
+
+La IA tiene especial interés por su capacidad para adaptar la presentación y sostener un diálogo. Su potencia tecnológica no debe confundirse con evidencia de eficacia individual. El diseño humano, la calidad de las fuentes, los límites y la evaluación son los que pueden convertir esas capacidades en una herramienta útil.
+
+**Maite dirige. Iván decide si quiere participar. Los profesionales conservan sus competencias. La ingeniería proporciona y verifica los medios.**
+
+El objetivo de construcción puede materializarse mediante una solución sencilla y personalizada, en vez de desarrollos adicionales innecesarios. La puesta en uso con Iván quedará condicionada a la autorización de Maite, a la participación voluntaria de Iván y a la comprobación de utilidad, adecuación y seguridad. Si no se cumplen esas condiciones, no se desplegará.
+
+---
+
+## Referencias preliminares
+
+Selección de investigación, guías y documentación oficial para revisión; no constituye una búsqueda sistemática ni una evaluación formal de calidad metodológica.
+
+1. Galuschka, K., Ise, E., Krick, K. y Schulte-Körne, G. (2014). *Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials*. PLOS ONE, 9(2), e89900. https://doi.org/10.1371/journal.pone.0089900
+2. Wood, S. G., Moxley, J. H., Tighe, E. L. y Wagner, R. K. (2018). *Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students With Reading Disabilities? A Meta-Analysis*. Journal of Learning Disabilities, 51(1), 73–84. https://doi.org/10.1177/0022219416688170
+3. Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. y Mariman, R. (2025). *Generative AI without guardrails can harm learning: Evidence from high school mathematics*. PNAS, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122 — contexto adicional: https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/
+4. Microsoft Support. *Usar el Lector inmersivo en Word*. https://support.microsoft.com/es-es/accessibility/word/use-immersive-reader-in-word
+5. Google. *Utilizar Enunciar selección: Ayuda de Accesibilidad de Android*. https://support.google.com/accessibility/android/answer/7349565?hl=es-149
+6. Change Dyslexia. *Dytective* y condiciones del servicio (documentación del proveedor, no evaluación independiente). https://www.changedyslexia.org/ · https://www.changedyslexia.org/terms-conditions
+7. OpenAI. *Europe Terms of Use*, actualización de 16 de enero de 2026. https://openai.com/policies/eu-terms-of-use/
+8. Miao, F. y Holmes, W. (2023). UNESCO. *Guidance for generative AI in education and research*. https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research
+9. UNICEF Innocenti (2025). *Guidance on AI and children*, versión 3.0. https://www.unicef.org/innocenti/reports/policy-guidance-ai-children
+10. España. Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, texto consolidado. https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673
+
+---
+
+**Fin del borrador v0.2.** Pendiente de revisión de Javier, valoración de Maite y, si procede, participación de Iván. No se ha implementado, probado ni autorizado una herramienta para Iván.

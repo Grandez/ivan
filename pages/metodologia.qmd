@@ -1,0 +1,151 @@
+---
+title: "Nuestra metodología"
+toc: false
+---
+
+## IASI
+
+Javier y yo llevamos tiempo trabajando en **IASI, una metodología formal de ingeniería asistida con sistemas inteligentes** (*Engineering with Intelligent Systems*). No es una aplicación ni un modelo de inteligencia artificial: es una forma estructurada de definir, organizar, ejecutar y validar el trabajo cuando utilizamos sistemas inteligentes como asistentes.
+
+Su finalidad es aprovechar las posibilidades de la IA sin renunciar a lo que consideramos esencial en ingeniería: la comprensión del problema, el control de las decisiones, la verificación de los resultados y la responsabilidad humana.
+
+Esta es la base metodológica que pretendemos utilizar en Project Ivan. Sin entrar en los detalles de IASI, para nuestro caso manejaremos cinco conceptos fundamentales que nos permitirán explicar cómo trasladaremos tus decisiones a la herramienta y cómo mantendrás el control sobre su funcionamiento.
+
+```{mermaid}
+flowchart LR
+  I["Inputs<br/>Requisitos"] --> S["Specifications<br/>Reglas de funcionamiento"]
+  S --> A["Activities<br/>Actividades"]
+  A --> T["Tasks<br/>Tareas"]
+  T --> O["Outputs<br/>Resultados"]
+```
+
+## Inputs: las reglas del juego
+
+Los **inputs** son los requisitos, objetivos y restricciones que recibe el proyecto desde fuera. No los decide la inteligencia artificial ni los decidimos nosotros como equipo técnico. En palabras de Javier, son «orden de Dios».
+
+En el ámbito del proyecto, estos requisitos tienen **prioridad absoluta**. Ninguna especificación, actividad, tarea, respuesta de la IA o información procedente del exterior puede modificarlos, contradecirlos ni eludirlos. Si una tarea no puede realizarse respetándolos, no se autoriza; si existe alguna duda, se consulta.
+
+Algunos ejemplos de posibles inputs serían:
+
+1. **Maite tiene la dirección del proyecto.** Las decisiones y los criterios que lo gobiernan deben contar con su aprobación.
+2. **Ámbito de utilización.** La herramienta solo puede utilizarse para las actividades y finalidades autorizadas por Maite.
+3. **Privacidad.** La información personal, los trabajos originales y el historial de Iván deben permanecer en el ordenador; cualquier dato necesario para utilizar servicios externos se limita a lo previamente autorizado.
+4. **Contenido y seguridad.** Los contenidos que recibe Iván deben ajustarse a los criterios establecidos, también cuando procedan de Internet o de una respuesta generada por la IA.
+5. **Autonomía de Iván.** La herramienta debe adaptarse a sus necesidades e intereses y respetar su decisión de participar; no debe sustituir a sus profesionales ni formular diagnósticos.
+
+Son ejemplos que concretaremos contigo. Los inputs aprobados serán la referencia obligatoria para todo lo que hagamos después, dentro de los requisitos legales y de seguridad aplicables. Solo podrán modificarse con tu autorización.
+
+## Specifications: convertir los requisitos en reglas de funcionamiento
+
+Una vez definidos los inputs, los traducimos en especificaciones. Estas describen qué debe hacer la herramienta, cómo debe comportarse, qué está permitido, qué está prohibido y cómo se comprobará que cumple lo establecido.
+
+Por ejemplo, si un input establece que Iván solo puede recibir contenidos de determinadas materias, la especificación deberá definir qué materias están autorizadas, cómo se aplicará ese límite y qué ocurrirá cuando una solicitud quede fuera de él.
+
+La IA no se concede permisos a sí misma. Las especificaciones se derivan de tus requisitos y deben poder revisarse antes de aplicarlas.
+
+## Activities: actividades con un objetivo
+
+A partir de las especificaciones podemos diseñar actividades adecuadas a los objetivos, los intereses y las necesidades de Iván. Cada actividad persigue un objetivo y se desarrolla mediante una o varias tareas relacionadas entre sí.
+
+Por ejemplo, una actividad podría consistir en **comprender por qué se producen las mareas**. No estamos hablando de una pregunta aislada, sino de una pequeña experiencia de aprendizaje que puede combinar explicaciones, imágenes, simulaciones, preguntas y ejercicios.
+
+## Tasks: lo que se hace realmente
+
+Dentro de cada actividad definimos las tareas concretas que Iván realizará y las ayudas que la herramienta puede ofrecerle. Siguiendo con el ejemplo de las mareas, podríamos proponer:
+
+1. Observar una simulación de la Tierra y la Luna.
+2. Predecir qué ocurrirá al modificar su posición relativa.
+3. Comprobar la predicción utilizando la simulación.
+4. Explicar con sus propias palabras lo que ha comprendido, oralmente, por escrito o mediante un dibujo.
+
+Cada tarea tiene su propio propósito y puede generar un resultado que nos permita conocer qué ha comprendido y qué necesita explorar posteriormente. La actividad, por tanto, da sentido al conjunto de tareas.
+
+Dentro de las tareas conviene distinguir cuatro aspectos:
+
+1. **Definición de las tareas.** La IA puede seleccionar, generar y adaptar las tareas en función de la actividad, de las respuestas de Iván y de su evolución, siempre dentro de las especificaciones y autorizaciones establecidas. No necesitamos preparar de antemano todos los ejercicios posibles.
+2. **Realización de las tareas.** Iván puede realizar un trabajo utilizando diferentes medios. Por ejemplo, puede dictar una explicación sobre las mareas y pedir a la IA que la transcriba y puntúe. El contenido intelectual sigue siendo suyo; la IA le ayuda a expresarlo por escrito, sin añadir conocimientos ni sustituir su razonamiento. Ese trabajo podría servir para estudiar, preparar una exposición o entregarlo en clase cuando esa modalidad de ayuda esté permitida.
+3. **Escritura sin asistencia.** Habrá tareas en las que el requisito sea que Iván escriba por sí mismo, sin que la IA corrija, complete, sugiera palabras ni modifique su texto. También se evitarán las ayudas automáticas de escritura que puedan alterar el resultado. Conservaremos el texto original tal y como lo ha escrito. Estas tareas, definidas y aprobadas conforme a tus criterios, serán fundamentales tanto para practicar la escritura como para disponer de muestras comparables a lo largo del tiempo.
+4. **Evaluación de las tareas.** Nos interesa distinguir qué sabe y comprende Iván de su capacidad para expresarlo mediante la escritura. Un trabajo dictado puede permitirnos valorar sus conocimientos sobre las mareas, pero no demostrar por sí mismo su competencia ortográfica. Cuando el objetivo de la tarea sea precisamente trabajar la lectoescritura, las ayudas deberán ajustarse a ese objetivo.
+
+No pretendemos que tengas que aprobar personalmente cada una de las miles de tareas que puedan llegar a realizarse. Distinguiremos entre:
+
+- **Aprobación expresa:** la tarea requiere tu autorización individual antes de ejecutarse.
+- **Aprobación automática:** la tarea cumple condiciones que tú ya has aprobado previamente y puede realizarse sin que tengas que intervenir de nuevo.
+
+Si una tarea no cumple las condiciones para su aprobación automática, se detiene o se somete a tu revisión. No existe una autorización implícita por ausencia de respuesta.
+
+### Escritura sin asistencia: una de las claves del proyecto
+
+Hasta ahora hemos hablado de cómo la IA puede facilitar que Iván acceda al conocimiento y exprese lo que sabe. Pero hay otra posibilidad que nos interesa especialmente: **utilizar la inteligencia artificial para trabajar precisamente aquello que le resulta más difícil, la escritura**.
+
+En determinadas tareas será un requisito que Iván escriba por sí mismo, sin autocorrección, sin sugerencias de palabras y sin que la IA intervenga en la redacción. No pretendemos evitarle el esfuerzo de escribir, sino aprovecharlo. Conservaremos localmente cada texto original, fechado y asociado a la tarea que lo ha generado. Cualquier corrección o análisis posterior será un resultado independiente y nunca modificará el original.
+
+#### ¿Qué puede aportar aquí la inteligencia artificial?
+
+Una persona puede analizar un texto, reconocer errores y observar dificultades. Pero imaginemos disponer de cien, quinientos o mil textos escritos por Iván a lo largo de meses o años. Analizarlos sistemáticamente, cotejarlos entre sí y estudiar la evolución de múltiples indicadores exigiría una dedicación difícilmente asumible de forma manual.
+
+Con la ayuda de la IA y de herramientas de análisis podemos aspirar a:
+
+- Identificar errores recurrentes y patrones de sustitución, omisión, inversión o confusión de letras.
+- Detectar en qué palabras, posiciones o contextos aparecen con mayor frecuencia.
+- Distinguir dificultades persistentes de errores ocasionales.
+- Identificar sus puntos fuertes, sus puntos débiles y aquellos aspectos en los que está progresando.
+- Comparar muestras de diferentes fechas y observar tendencias, avances o dificultades que todavía persisten, teniendo en cuenta la longitud y complejidad de cada texto y las condiciones en las que se escribió.
+- Generar nuevas tareas dirigidas a trabajar aspectos concretos, de acuerdo con tus criterios, y comprobar posteriormente su evolución.
+
+#### Un ejemplo concreto
+
+Supongamos que en los textos de Iván observamos una confusión recurrente entre la `i` y la `l`. Podríamos diseñar decenas de tareas aparentemente diferentes, relacionadas con sus intereses, pero que compartan una característica: ofrecer numerosas oportunidades de utilizar esas dos letras.
+
+No se trata de repetir siempre el mismo ejercicio. Una tarea podría estar relacionada con las mareas, otra con animales y otra con astronomía. La IA nos ayudaría a generar actividades variadas que permitan practicar el mismo aspecto subyacente y obtener muestras comparables.
+
+Podríamos estudiar cómo cambia la frecuencia de esa confusión respecto al número de oportunidades de cometerla. Y repetir el proceso con otros patrones, sin perder de vista lo que Iván hace bien.
+
+```{mermaid}
+flowchart TD
+  A["Tareas de escritura sin asistencia"] --> B["Textos originales fechados"]
+  B --> C["Historial de textos conservado localmente"]
+  C --> D["Análisis longitudinal: patrones, fortalezas y dificultades"]
+  D --> E["Revisión e interpretación por Maite"]
+  E --> F["Nuevas tareas adaptadas"]
+  F --> A
+```
+
+De cada tarea obtendremos así dos resultados de naturaleza distinta:
+
+1. **El resultado puntual:** qué ha comprendido Iván, qué sabe y cómo ha resuelto la tarea.
+2. **El resultado longitudinal:** una nueva muestra que, incorporada al conjunto de las anteriores, nos permitirá estudiar cómo evoluciona su escritura.
+
+Es este segundo resultado el que adquiere un valor especial con el tiempo. No buscamos únicamente corregir un texto, sino construir un historial que permita observar, medir y comprender mejor su evolución. Los análisis serán revisables, estarán vinculados a los textos originales y no constituirán por sí mismos una evaluación clínica ni un diagnóstico. Tú determinarás qué indicadores son relevantes y cómo interpretar los resultados.
+
+**Aquí es donde creemos que Project Ivan adquiere una especial fuerza: combinar la personalización de las tareas con una capacidad de análisis y seguimiento a una escala difícilmente alcanzable mediante el trabajo manual.**
+
+No queremos escribir por Iván. Queremos que Iván escriba y utilizar la IA para comprender cómo evoluciona, identificar dónde necesita reforzar su aprendizaje y diseñar tareas específicas que le ayuden a progresar.
+
+No buscamos que Iván dependa cada vez más de la IA, sino que, gracias a ella, sea cada vez más autónomo.
+
+## Outputs: comprobar y aprender
+
+Cada tarea produce resultados que podremos conservar, revisar y relacionar con el objetivo que la originó. Nos interesa tanto el resultado puntual como el seguimiento de su evolución, siempre según los criterios que tú establezcas y respetando la privacidad acordada. Cuando intervenga la IA en la elaboración de un trabajo, será importante distinguir la aportación original de Iván de las transformaciones y ayudas proporcionadas por la herramienta.
+
+Antes de aceptar un resultado, habrá que comprobar que responde a la tarea y a los requisitos que la gobiernan. Si no es satisfactorio, se corrige, se descarta o se replantea la tarea.
+
+## El flujo de trabajo
+
+```{mermaid}
+flowchart TD
+  I["Inputs: requisitos aprobados por Maite"] --> E["Especificaciones: reglas y límites"]
+  E --> AC["Actividades"]
+  AC --> T["Tareas propuestas"]
+  T --> A{"¿Está autorizada?"}
+  A -->|Sí| X["Ejecución"]
+  A -->|No o duda| R["Revisión por Maite"]
+  R -->|Autorizada| X
+  R -->|No autorizada| N["No se ejecuta"]
+  X --> V["Validación del resultado"]
+  V --> O["Resultados y seguimiento"]
+```
+
+Este es el planteamiento que construiremos y probaremos, no una afirmación de que los controles ya estén implementados. Queremos que puedas conocer las reglas, aprobarlas, revisar los resultados y detener aquello que consideres necesario.
+
+**Tú defines los requisitos y los límites. Nosotros nos ocupamos de trasladarlos a la herramienta.**

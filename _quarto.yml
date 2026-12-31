@@ -1,0 +1,51 @@
+project:
+  type: website
+  resources:
+    - resources/**
+
+lang: es
+
+website:
+  title: "Project Ivan"
+  page-navigation: true
+  search: false
+  announcement:
+    dismissable: false
+    content: "![](/resources/images/ants.png){.iasi-ants-image}"
+    type: light
+    position: above-navbar
+
+  navbar:
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: pages/propuesta-practica.qmd
+        text: Propuesta práctica
+      - href: pages/informe-tecnico.qmd
+        text: Informe técnico
+      - text: "Guía práctica"
+        menu:
+          - href: pages/primeros-pasos.qmd
+            text: Primeros pasos
+          - href: pages/instalar-chatgpt.qmd
+            text: ChatGPT Desktop
+          - href: pages/que-soy-yo.qmd
+            text: "Qué soy yo"
+      - href: pages/metodologia.qmd
+        text: Metodología
+      - href: pages/bibliografia.qmd
+        text: Bibliografía y referencias
+
+format:
+  html:
+    theme:
+      - cosmo
+      - resources/css/iasi.scss
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    include-before-body:
+      - resources/html/cover-message.html
+
+editor: visual

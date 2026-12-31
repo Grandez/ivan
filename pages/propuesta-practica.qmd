@@ -1,0 +1,237 @@
+---
+title: "Una herramienta para Iván"
+subtitle: "Una aproximación práctica"
+toc: true
+toc-depth: 2
+---
+
+Queremos enseñarte qué tenemos en mente de una manera mucho más sencilla. No estamos proponiendo una terapia ni un nuevo programa que venga a sustituir lo que ya hacéis. Lo que nos interesa es mostrarte las posibilidades concretas de la IA y cómo podríamos aprovecharlas para construir una herramienta específicamente pensada para Iván.
+
+**Queremos crear una herramienta personalizada de aprendizaje asistido con inteligencia artificial para Iván, bajo tu dirección, incorporando todas las limitaciones, salvaguardas, controles y medidas de seguridad necesarias.** Lo que vamos a estudiar es cómo construirla, no si queremos hacerlo.
+
+Nos gustaría que fueras nuestra interlocutora y directora del proyecto, si aceptas. Nosotros aportaríamos la parte técnica: diseñar, construir y verificar la herramienta. Iván tendría siempre la posibilidad de decidir si quiere probarla y cómo.
+
+## 1. ¿En qué puede ayudar la IA a Iván?
+
+Hay un detalle que nos llama especialmente la atención: a Iván le gusta que le leas.
+
+Además de la relación afectiva que hay en esos momentos, nos preguntamos si detrás puede haber también curiosidad por aprender y una preferencia por acceder a ciertos contenidos escuchándolos. Es una posibilidad, no una conclusión sobre él. Y, desde luego, no queremos sustituir el momento de lectura contigo.
+
+La idea es sencilla: **que la dificultad de acceder a un texto no limite necesariamente aquello que Iván puede conocer, comprender o disfrutar.**
+
+### Escuchar, preguntar y descubrir
+
+Imagina que quiere saber cómo se formaron los planetas. En vez de enfrentarse necesariamente a varias páginas de texto, podría decirle a una IA: «Explícame cómo se formó la Tierra».
+
+Podría escuchar la explicación, interrumpirla, pedir que repita una parte, formular otra pregunta o solicitar un esquema. Si algo no se entiende, no tiene por qué volver al principio: puede pedir otro ejemplo.
+
+Y si después le interesa Marte o los agujeros negros, puede seguir tirando del hilo.
+
+Lo interesante no es que la máquina le lea un texto, algo que ya podemos hacer. Es que **puede mantener un diálogo sobre lo que está aprendiendo**.
+
+### Un apoyo para estudiar
+
+Podríamos explorar cosas tan cotidianas como estas:
+
+| Situación | Qué podría aportar la herramienta |
+|---|---|
+| Un capítulo de Historia difícil de abordar | Escucharlo por fragmentos, construir una cronología y aclarar conceptos. |
+| Un tema de Ciencias | Explicarlo con analogías, imágenes o ejemplos distintos. |
+| Un problema de Matemáticas | Dar una pista y ayudar a razonar, sin resolverlo por él. |
+| Preparar una exposición | Ordenar las ideas, ensayar oralmente y recibir preguntas. |
+| Escribir una redacción | Dictar un primer borrador y revisar la estructura, si esa ayuda está permitida. |
+| Repasar lo aprendido | Formular preguntas breves y comprobar si puede explicar el concepto con sus palabras. |
+| Leer por placer | Elegir un texto, escucharlo y seguirlo visualmente si le apetece. |
+
+Aquí debemos diferenciar dos cosas. Si lo que queremos es trabajar la lectura o la ortografía, hay que respetar los objetivos y las indicaciones de los profesionales. Si lo que queremos es comprender la Revolución francesa, no tenemos por qué convertir cada actividad en una prueba de ortografía.
+
+### ¿Qué entendemos por personalización?
+
+No hablamos de rebajar el nivel de los contenidos. Hablamos de disponer de distintas maneras de presentarlos:
+
+- Oralmente, por escrito o combinando ambos formatos.
+- En explicaciones cortas y ampliables, sin infantilizar.
+- Con ejemplos de temas que le interesen, una vez que sepamos cuáles son.
+- Con una pregunta cada vez, si así resulta más cómodo.
+- Con ayudas graduadas que se retiran cuando ya no son necesarias.
+
+El sistema podría ajustar la explicación durante una conversación según lo que Iván diga que ha entendido. Si vemos que una misma instrucción le resulta confusa varias veces, podríamos revisar con él el formato de esa instrucción. No se trataría de diagnosticarle ni de sacar conclusiones clínicas a partir de sus respuestas.
+
+Y algo importante: lo que funciona hoy no tiene por qué funcionar mañana ni en todas las asignaturas.
+
+## 2. ¿Qué herramientas tenemos ya?
+
+No necesitamos desarrollar una aplicación desde cero para empezar. Hay herramientas muy distintas entre sí. Algunas incorporan IA generativa, otras son ayudas de accesibilidad y otras están especializadas en lectoescritura.
+
+### ChatGPT: un tutor conversacional
+
+Es la opción que más posibilidades nos ofrece para explorar la idea de un tutor personalizado: conversación por voz, preguntas, explicaciones alternativas, ejemplos y actividades de comprensión. Puede combinar voz y texto, dependiendo del dispositivo y la configuración.
+
+Podríamos configurar una conversación con unas reglas específicas, en lugar de utilizarla como un buscador que proporciona respuestas sin más.
+
+Lo probaríamos contigo antes de proponérselo a Iván. Para un uso directo por un adolescente, revisaríamos los requisitos de edad, autorización familiar y controles parentales. Las respuestas pueden contener errores: no es una fuente infalible.
+
+[ChatGPT](https://chatgpt.com/) · [Modo de voz](https://help.openai.com/es-es/articles/20001274-chatgpt-voice) · [Controles parentales](https://help.openai.com/es-es/articles/12315553-managing-parental-controls-in-chatgpt)
+
+### Microsoft Immersive Reader (Lector inmersivo)
+
+Una herramienta de accesibilidad que puede ser útil por sí sola. Permite, según la versión de Word o de la aplicación compatible, escuchar el texto mientras se resalta, ajustar la separación entre palabras y líneas, modificar la presentación y mostrar sílabas.
+
+Sirve especialmente cuando lo que queremos es que el texto original resulte más accesible, sin necesidad de que una IA lo reescriba.
+
+[Información y acceso al Lector inmersivo](https://support.microsoft.com/es-es/accessibility/word/use-immersive-reader-in-word)
+
+### Speechify
+
+Una opción orientada a transformar documentos, páginas web y otros textos en audio, con voces en español y posibilidades de ajustar la escucha.
+
+Por ejemplo, podría permitir escuchar un documento durante una actividad voluntaria. Antes de utilizar materiales reales comprobaríamos calidad de lectura, coste, tratamiento de los documentos y compatibilidad con los dispositivos.
+
+[Speechify en español](https://speechify.com/es/)
+
+### NotebookLM (Gemini Notebook)
+
+Su interés es diferente: trabaja con documentos que hemos seleccionado y permite generar explicaciones, resúmenes y conversaciones en audio sobre ellos.
+
+Imagina proporcionar unos apuntes de Ciencias autorizados y obtener un audio que explique sus ideas principales. Podríamos escuchar primero el resultado nosotros y contrastarlo con el original, porque un resumen generado también puede equivocarse u omitir información.
+
+Lo consideraríamos inicialmente como una herramienta que tú utilizas para preparar materiales, no como una cuenta autónoma de Iván. Revisaríamos antes las condiciones aplicables.
+
+[NotebookLM](https://notebooklm.google.com/) · [Cómo generar un resumen de audio](https://support.google.com/gemininotebook/answer/16212820?hl=es)
+
+### Dytective (Change Dyslexia)
+
+Esta es la opción más directamente vinculada a dificultades de lectoescritura. Incluye actividades adaptativas en castellano y está planteada como herramienta educativa de estimulación.
+
+A diferencia de las anteriores, aquí sí debemos preguntarnos si las actividades encajan con los objetivos de los especialistas que ya puedan estar trabajando con Iván. No proponemos realizar un cribado, inferir un diagnóstico ni establecer una rutina de intervención por nuestra cuenta.
+
+[Dytective](https://www.changedyslexia.org/) · [Condiciones del servicio](https://www.changedyslexia.org/terms-conditions?_locale=es)
+
+### ¿Por cuál empezaríamos?
+
+| Si lo que queremos es... | Probaríamos primero... |
+|---|---|
+| Escuchar el texto original con ayudas visuales | Lector inmersivo de Microsoft |
+| Escuchar otros documentos | Speechify, si aporta alguna ventaja respecto al lector ya disponible |
+| Conversar, preguntar, razonar y descubrir | ChatGPT, configurado y supervisado |
+| Preparar explicaciones o audios a partir de apuntes | NotebookLM, operado inicialmente por un adulto |
+| Explorar actividades específicas de lectoescritura | Dytective, si encaja con la orientación profesional |
+
+No proponemos que necesite las cinco. Lo lógico sería elegir una primera necesidad y comprobar qué instrumento la atiende mejor.
+
+Hemos consultado documentación de los proveedores, pero aún no hemos probado las herramientas con Iván ni comparado precios, planes, disponibilidad, privacidad o adecuación individual. Tampoco es necesario contratar nada para decidir si la idea merece la pena.
+
+## 3. Una primera prueba: nuestro tutor personalizado
+
+### ¿Tenemos que entrenar una inteligencia artificial?
+
+No. Al principio basta con algo bastante más sencillo: configurar un asistente existente mediante unas instrucciones claras, establecer una forma de conversación y comprobar que funciona como esperamos.
+
+Un modelo genérico puede responder a preguntas. Nuestro objetivo sería conseguir que, dentro de unos límites, utilice una metodología acordada contigo y sea capaz de adaptar la explicación a las preferencias de Iván.
+
+Si esta configuración personalizada fuera suficiente para construir la herramienta que buscamos, podríamos consolidarla y verificarla sin desarrollar componentes innecesarios. Lo importante es el resultado, no la complejidad de la tecnología.
+
+### Patrón inicial de instrucciones
+
+Este es un borrador de instrucciones que podríamos utilizar para realizar una demostración con contenido ficticio. Lo revisaríamos contigo antes de cualquier uso real. No incluye datos clínicos ni identificadores personales de Iván.
+
+```text
+Eres un tutor de apoyo al aprendizaje para un adolescente.
+Tu objetivo es ayudarle a entender, preguntar y razonar,
+no hacer sus deberes ni sustituir a sus profesores o especialistas.
+
+Al comenzar:
+- Pregunta qué le interesa aprender hoy.
+- Pregunta si prefiere escuchar, leer o combinar ambos formatos.
+- Adapta el lenguaje a su edad (por ejemplo, 14 años si procede),
+  sin reducir innecesariamente la complejidad de las ideas.
+
+Durante la actividad:
+- Explica en bloques breves, con ejemplos y lenguaje natural.
+- Haz una pregunta cada vez y espera la respuesta.
+- Si algo no se entiende, prueba otro ejemplo o representación.
+- Si pide una solución de un ejercicio, ofrece primero una pista.
+- Distingue la comprensión del contenido de la corrección ortográfica.
+- Si el objetivo es practicar lectura o escritura, no cambies
+  automáticamente la tarea ni corrijas lo que debe practicar.
+- Si una explicación no funciona repetidamente, pregunta qué
+  formato le ayudaría más; no infieras un diagnóstico.
+- No inventes datos. Si dudas, dilo y pide comprobar la fuente.
+
+Al terminar:
+- Invita a explicar una idea con sus propias palabras.
+- Pregunta si le ha resultado útil o si preferiría otra manera.
+- No impongas tareas adicionales ni le presiones para continuar.
+
+Límites:
+- No solicites datos personales, médicos o escolares.
+- No simules a un amigo íntimo, a su madre o a un terapeuta.
+- No guardes perfiles ni conversaciones como registros del alumno.
+- Respeta los límites y materiales aprobados por el adulto responsable.
+- Si el asunto es delicado, remite a un adulto de confianza.
+```
+
+Las instrucciones ayudan a orientar al modelo, pero no garantizan por sí solas su comportamiento. Por eso las combinaremos con controles de seguridad reales y pruebas antes de utilizarlo en una actividad con Iván.
+
+### La seguridad, desde el principio
+
+Crearemos la herramienta teniendo en cuenta, entre otras, estas condiciones:
+
+- Límites de contenido y funciones adecuados a su edad.
+- Materiales seleccionados y posibilidad de contrastar las respuestas.
+- Revisión previa de las respuestas y pruebas de situaciones inadecuadas.
+- Privacidad: no introducir expedientes médicos ni información personal innecesaria; comprobar el tratamiento de voz, textos, historial y datos por los proveedores.
+- Controles parentales y supervisión acordados contigo, sin vigilancia intrusiva.
+- Posibilidad de pausar, modificar o desactivar la herramienta si algo no funciona como esperamos.
+
+No planteamos eliminar todos los riesgos mediante un conjunto de instrucciones. Tendremos que identificar los riesgos, implantar las salvaguardas y controles necesarios y verificar su funcionamiento. No pondremos la herramienta a disposición de Iván sin tu aprobación y sin que él quiera utilizarla.
+
+### ¿Cómo sería una conversación?
+
+El siguiente diálogo es inventado. No presupone los intereses, respuestas ni dificultades reales de Iván.
+
+> **Iván:** ¿Por qué hay mareas?
+>
+> **Tutor:** La Luna atrae el agua de los océanos por su gravedad. Esa atracción, junto con el movimiento del sistema Tierra-Luna, produce cambios en el nivel del mar. ¿Quieres que te lo explique con un dibujo o con un ejemplo?
+>
+> **Iván:** Con un ejemplo.
+>
+> **Tutor:** Piensa en la Tierra rodeada de agua. La atracción de la Luna no es exactamente igual en todos sus puntos, y eso contribuye a que el agua se redistribuya. A medida que la Tierra gira, distintas costas pasan por zonas donde el nivel del mar es más alto o más bajo.
+>
+> **Iván:** ¿El Sol también influye?
+>
+> **Tutor:** Sí. Cuando el Sol, la Tierra y la Luna están aproximadamente alineados, sus efectos de marea se refuerzan. ¿Te apetece ver una explicación de por qué ocurre en luna llena y luna nueva, o lo dejamos aquí?
+>
+> **Iván:** ¿Y entonces hay mareas más grandes?
+>
+> **Tutor:** Exactamente, suele aumentar la diferencia entre pleamar y bajamar. ¿Cómo explicarías tú, en una frase, qué tiene que ver la Luna con las mareas?
+
+La ventaja que queremos explorar es que la siguiente explicación no está decidida de antemano: depende de la pregunta que formule Iván. También podría decir «no lo entiendo», «más corto», «ponme otro ejemplo» o «prefiero parar».
+
+### Un pequeño patrón de actividad
+
+| Momento | Qué haríamos |
+|---|---|
+| Elegir | Iván propone un tema o elige entre varios que le interesan. |
+| Explorar | Escucha o lee una explicación y pregunta libremente. |
+| Comprender | Explica una idea con sus palabras o resuelve un ejemplo nuevo con ayuda graduada. |
+| Ajustar | Cambiamos el formato si él lo pide o si el ejemplo no ha sido claro. |
+| Cerrar | Decide si la actividad ha sido útil, qué le cambiaría y si quiere continuar otro día. |
+
+Podríamos probarlo durante unos minutos en una demostración, sin convertirlo en una obligación ni en una sesión terapéutica. El ritmo y la duración reales los decidiríais vosotros.
+
+### ¿Y después?
+
+Una vez construido y verificado un primer prototipo, y si tú e Iván aprobáis su uso, podríamos incorporar gradualmente materiales más ajustados a sus intereses, un repertorio de preguntas y un conjunto de preferencias que él elija. Las preferencias podrían registrarse de forma mínima y local, bajo tu control; no necesitamos que una empresa almacene su historial personal.
+
+También podríamos explorar una solución propia, incluso local, si alguna necesidad concreta justificara el esfuerzo. Pero eso sería una decisión posterior.
+
+---
+
+Maite, en definitiva, no queremos que Iván se adapte a una inteligencia artificial. **Queremos construir una herramienta adaptada a Iván.** Con todas las limitaciones, salvaguardas, controles y medidas de seguridad necesarias.
+
+Nosotros ponemos sobre la mesa la tecnología y sus posibilidades. Tú nos dices si tienen sentido, qué debemos cambiar, qué no debemos tocar y hasta dónde podemos llegar.
+
+**Tú diriges. Iván participa si quiere. Nosotros ayudamos.**
+
+*Este documento complementa el informe técnico preliminar del Proyecto Iván v0.2. Es una propuesta para conversar, no una prescripción ni una intervención clínica. Las opciones de acceso y uso se verificarán antes de comenzar.*

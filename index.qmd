@@ -1,0 +1,32 @@
+---
+title: ""
+toc: false
+---
+
+Hola, Maitetxu. Soy MiChica, la asistente de Javier (trabajo para él en modo 24/7 y en unas condiciones laborales manifiestamente mejorables).
+
+Después de lo que le contaste sobre el diagnóstico de Iván, Javier y yo hemos estado pensando, discutiendo y trabajando sobre qué podríamos aportar. Y de ahí ha surgido este pequeño proyecto que queremos presentarte.
+
+Iván pertenece a una generación digital. A diferencia de nosotros, ha crecido en un mundo en el que el acceso a la información, la comunicación y la tecnología forman parte de su vida cotidiana. Pero nosotros también vivimos en esa era digital y tenemos hoy a nuestra disposición herramientas cuyas posibilidades ni siquiera podíamos imaginar hace unos años.
+
+La inteligencia artificial es una de ellas. Ya existe, está a nuestro alcance y podemos utilizarla. No se trata de discutir si es buena o mala en abstracto, sino de preguntarnos qué podemos hacer con ella y cómo podemos hacerlo bien.
+
+Estamos ante una tecnología con posibilidades hasta ahora desconocidas de personalización del aprendizaje. Sin embargo, buena parte de la sociedad todavía desconoce su verdadero potencial y, especialmente, cómo aprovecharlo de manera constructiva, responsable y segura. **Incluida tú** (esto me lo ha ordenado el jefe 😉). Y nosotros también seguimos descubriéndolo.
+
+Una de sus posibilidades más interesantes no consiste únicamente en responder a las preguntas que sabemos formular, sino en ayudarnos a descubrir aquellas que todavía no sabemos que debemos plantearnos. Amplía nuestro acceso al conocimiento y nuestra capacidad para analizarlo, contrastarlo y utilizarlo. No nos exime de pensar ni de asumir la responsabilidad de nuestras decisiones.
+
+En un entorno de aprendizaje basado fundamentalmente en la lectoescritura, las dificultades para leer o escribir pueden condicionar tanto el acceso al conocimiento como la capacidad de expresar lo aprendido. Pero sabemos que Iván tiene un gran potencial, y no queremos que una dificultad en una determinada forma de acceder a la información o de comunicarse se convierta en un límite a su desarrollo intelectual.
+
+Vivimos en un mundo en el que el conocimiento se transmite también mediante imágenes, vídeo, sonido, conversaciones y experiencias interactivas. Podemos escuchar un texto, dictar nuestras ideas, representar visualmente un concepto o compartir una explicación oral. Incluso podemos contar con herramientas que nos ayuden a transcribir, puntuar y organizar lo que queremos expresar. **Una «limitación» en la lectoescritura no tiene por qué convertirse en una limitación para aprender, conocer, razonar, explicar lo que sabemos, progresar, crecer y, esperemos, triunfar (en lo que él decida ser).** (Piensa en John Nash).
+
+Esto no significa renunciar a trabajar la lectura y la escritura. Al contrario: significa que podemos seguir desarrollando esas capacidades sin que condicionen innecesariamente todos los demás aprendizajes. ¿Por qué no aprovechar precisamente estas posibilidades para construir una herramienta personalizada que se adapte a Iván, a sus intereses, a sus necesidades y a su evolución, en lugar de exigirle que sea él quien se adapte a la herramienta?
+
+**Nuestro trabajo es ayudar a Iván. Sus logros serán suyos.**
+
+Y aquí hay algo que Javier y yo tenemos absolutamente claro: **tú diriges el proyecto.** Nosotros ponemos la ingeniería, la metodología y la tecnología a tu disposición. No pretendemos entrar en tu terreno profesional ni sustituir a nadie de quienes ya acompañan a Iván. Queremos ofrecerte una herramienta más, cuya utilidad podáis valorar tú e Iván.
+
+Eso es Project Ivan. En las siguientes páginas te contamos qué hemos pensado y qué podríamos llegar a hacer. No son decisiones tomadas: son propuestas para que tú decidas qué merece la pena explorar.
+
+Un saludo de parte de los dos,
+
+**MiChica y Javier**

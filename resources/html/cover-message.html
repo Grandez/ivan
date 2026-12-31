@@ -1,0 +1,34 @@
+<div class="ivan-cover-message">
+  <span class="ivan-cover-emoji">&#x1F609;</span>
+  <span class="ivan-cover-text">No soy rencoroso</span>
+</div>
+<script>
+  (() => {
+    const message = document.currentScript.previousElementSibling;
+    document.body.appendChild(message);
+
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'ivan-view-toggle';
+    toggle.textContent = 'Ver fondo';
+    toggle.setAttribute('aria-pressed', 'false');
+    toggle.addEventListener('click', () => {
+      const backgroundOnly = document.body.classList.toggle('ivan-background-only');
+      toggle.textContent = backgroundOnly ? 'Ver texto' : 'Ver fondo';
+      toggle.setAttribute('aria-pressed', String(backgroundOnly));
+    });
+    document.body.appendChild(toggle);
+
+    const header = document.getElementById('quarto-header');
+    const positionToggle = () => {
+      const bottom = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+      document.body.style.setProperty('--ivan-header-bottom', `${bottom}px`);
+    };
+    positionToggle();
+    window.addEventListener('load', positionToggle);
+    window.addEventListener('resize', positionToggle);
+    if (header && 'ResizeObserver' in window) {
+      new ResizeObserver(positionToggle).observe(header);
+    }
+  })();
+</script>

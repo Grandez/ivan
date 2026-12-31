@@ -1,0 +1,35 @@
+# Quarto: generated site and project cache
+/_site/
+/.quarto/
+/.quarto-cache/
+*_files/
+
+# R / RStudio: local session and user data
+/.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Local configuration and secrets
+/.env
+/.env.*
+!/.env.example
+/.Renviron
+*.pem
+*.key
+*.p12
+*.pfx
+/secrets/
+/data-private/
+
+# Temporary exclusion: sanitize this page before tracking it
+/pages/que-soy-yo.qmd
+
+# OS and editor temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.bak
+*.tmp
+*.swp
+*~

@@ -1,0 +1,47 @@
+---
+title: "ChatGPT Desktop"
+subtitle: "La aplicación de escritorio que utilizaremos en el proyecto"
+toc: true
+---
+
+ChatGPT puede utilizarse desde el navegador y desde el móvil, pero para nuestro proyecto utilizaremos preferentemente la **aplicación de escritorio de ChatGPT**. Nos interesa poder trabajar desde el ordenador con conversaciones, documentos, imágenes y otros materiales en un mismo entorno y, sobre todo, **que la información quede almacenada localmente, por seguridad y porque es un objetivo fundamental del proyecto**.
+
+Nuestra premisa de privacidad es sencilla: **no queremos que la información personal de Iván ni su historial de trabajo salgan del ordenador.** Los documentos originales, los resultados y su evolución se conservarán localmente, bajo nuestro control. Solo se enviará al servicio de IA la información imprescindible para realizar una tarea, previamente autorizada y, cuando proceda, anonimizada.
+
+Lógicamente, necesitaremos **usar servicios en la nube** para procesar determinadas tareas, pero únicamente con **datos temporales de trabajo**, limitados a lo imprescindible. No utilizaremos la nube como almacén del proyecto: los documentos y el historial de trabajo se conservarán localmente. Los datos enviados estarán sujetos a las condiciones de tratamiento y conservación del servicio utilizado.
+
+## Descargar e instalar
+
+1. Accede a la [página oficial de descarga de ChatGPT](https://chatgpt.com/es-ES/download/).
+2. Selecciona la versión de escritorio correspondiente a tu ordenador: **Windows** o **macOS**.
+3. Sigue las instrucciones de instalación y abre la aplicación.
+
+En macOS, comprueba los [requisitos de compatibilidad](https://help.openai.com/es-es/articles/9275200-downloading-the-chatgpt-macos-app). Si tu equipo no es compatible, puedes empezar provisionalmente desde el navegador.
+
+## Registrarse gratuitamente
+
+Al abrir ChatGPT:
+
+1. Si ya tienes una cuenta, inicia sesión con ella.
+2. Si no tienes cuenta, selecciona la opción para registrarte y utiliza uno de los métodos de identificación que te ofrezca la aplicación.
+3. Completa la verificación que se solicite y utiliza el plan gratuito para comenzar.
+
+**No tienes que pagar ni contratar una suscripción para crear tu cuenta y comenzar a probar ChatGPT.**
+
+## ¿Qué diferencia hay entre el plan gratuito y los de pago?
+
+La aplicación de escritorio y el plan de suscripción son dos cosas diferentes. Instalar ChatGPT en el ordenador no convierte tu cuenta en una cuenta de pago.
+
+| | Plan gratuito | Planes de pago |
+|---|---|---|
+| Conversaciones y preguntas | Funciones habituales de conversación | Mayor acceso a determinadas capacidades y modelos |
+| Voz, imágenes y documentos | Acceso sujeto a disponibilidad y límites | Límites superiores o funciones adicionales, según el plan |
+| Trabajo con IA | Posibilidad de experimentar con las funciones disponibles | Acceso más amplio a determinadas funciones avanzadas, según el plan |
+
+Las prestaciones y los límites evolucionan y no son iguales en todos los dispositivos, planes o regiones. Puedes consultar la [comparativa oficial de planes y precios](https://chatgpt.com/es-ES/pricing/) para conocer las diferencias vigentes.
+
+Nuestra recomendación es sencilla: **empieza con la cuenta gratuita**. Si durante el proyecto identificamos una función que realmente necesitamos y no está disponible en ese plan, estudiaremos entonces las alternativas.
+
+## ¿Y ahora?
+
+Con la aplicación instalada y tu cuenta abierta, ya podemos empezar a experimentar con las [primeras pruebas](primeros-pasos.qmd). No es necesario instalar otras herramientas todavía.
