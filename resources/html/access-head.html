@@ -1,0 +1,12 @@
+<script>
+  (() => {
+    let authorized = false;
+    try { authorized = sessionStorage.getItem('project-ivan-demo-access') === 'yes'; } catch (_) {}
+    if (!authorized) document.documentElement.classList.add('ivan-access-locked');
+  })();
+</script>
+<style>
+  html.ivan-access-locked body { overflow: hidden; }
+  html.ivan-access-locked body > :not(.ivan-access-gate) { visibility: hidden !important; }
+  html.ivan-access-locked .ivan-access-gate { visibility: visible !important; }
+</style>

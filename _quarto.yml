@@ -45,7 +45,9 @@ format:
     css: styles.css
     toc: true
     smooth-scroll: true
+    include-in-header: resources/html/access-head.html
     include-before-body:
+      - resources/html/access-gate.html
       - resources/html/cover-message.html
 
 editor: visual

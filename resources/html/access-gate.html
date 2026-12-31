@@ -1,0 +1,46 @@
+<div class="ivan-access-gate" hidden>
+  <form class="ivan-access-card" aria-label="Acceso a Project Ivan">
+    <h1>Project Ivan</h1>
+    <div class="ivan-access-warning" aria-hidden="true">&#x2620;&#xFE0E;</div>
+    <p><strong>Esta web es privada.</strong></p>
+    <p>Si no deberías estar aquí, por favor, cierra esta página… o atente a las consecuencias.</p>
+    <label for="ivan-access-password">Contraseña</label>
+    <input id="ivan-access-password" type="password" required autocomplete="off" />
+    <div class="ivan-access-actions">
+      <button type="submit">Entrar</button>
+      <button type="button" class="ivan-access-close">Cerrar</button>
+    </div>
+    <p class="ivan-access-error" role="alert" hidden>Contraseña incorrecta.</p>
+  </form>
+</div>
+<script>
+  (() => {
+    const gate = document.currentScript.previousElementSibling;
+    if (!document.documentElement.classList.contains('ivan-access-locked')) {
+      gate.remove();
+      return;
+    }
+    document.body.appendChild(gate);
+    gate.hidden = false;
+    const form = gate.querySelector('form');
+    const input = gate.querySelector('input');
+    const error = gate.querySelector('.ivan-access-error');
+    gate.querySelector('.ivan-access-close').addEventListener('click', () => {
+      window.location.replace('https://duckduckgo.com/');
+    });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      // Demonstration only: this client-side check is NOT authentication.
+      if (input.value.normalize('NFC') !== 'Iván') {
+        error.hidden = false;
+        input.value = '';
+        input.focus();
+        return;
+      }
+      try { sessionStorage.setItem('project-ivan-demo-access', 'yes'); } catch (_) {}
+      document.documentElement.classList.remove('ivan-access-locked');
+      gate.remove();
+    });
+    input.focus();
+  })();
+</script>
