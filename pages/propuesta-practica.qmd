@@ -1,8 +1,7 @@
 ---
 title: "Una herramienta para Iván"
 subtitle: "Una aproximación práctica"
-toc: true
-toc-depth: 2
+toc: false
 ---
 
 Queremos enseñarte qué tenemos en mente de una manera mucho más sencilla. No estamos proponiendo una terapia ni un nuevo programa que venga a sustituir lo que ya hacéis. Lo que nos interesa es mostrarte las posibilidades concretas de la IA y cómo podríamos aprovecharlas para construir una herramienta específicamente pensada para Iván.
@@ -127,7 +126,7 @@ Hemos consultado documentación de los proveedores, pero aún no hemos probado l
 
 No. Al principio basta con algo bastante más sencillo: configurar un asistente existente mediante unas instrucciones claras, establecer una forma de conversación y comprobar que funciona como esperamos.
 
-Un modelo genérico puede responder a preguntas. Nuestro objetivo sería conseguir que, dentro de unos límites, utilice una metodología acordada contigo y sea capaz de adaptar la explicación a las preferencias de Iván.
+Un modelo genérico puede responder a preguntas. Nuestro objetivo sería conseguir que, dentro de unos límites, utilice [una metodología](metodologia.qmd) acordada contigo y sea capaz de adaptar la explicación a las preferencias de Iván.
 
 Si esta configuración personalizada fuera suficiente para construir la herramienta que buscamos, podríamos consolidarla y verificarla sin desarrollar componentes innecesarios. Lo importante es el resultado, no la complejidad de la tecnología.
 
@@ -143,7 +142,7 @@ no hacer sus deberes ni sustituir a sus profesores o especialistas.
 Al comenzar:
 - Pregunta qué le interesa aprender hoy.
 - Pregunta si prefiere escuchar, leer o combinar ambos formatos.
-- Adapta el lenguaje a su edad (por ejemplo, 14 años si procede),
+- Adapta el lenguaje a su edad (13 años),
   sin reducir innecesariamente la complejidad de las ideas.
 
 Durante la actividad:

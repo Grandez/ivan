@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT Desktop"
 subtitle: "La aplicación de escritorio que utilizaremos en el proyecto"
-toc: true
+toc: false
 ---
 
 ChatGPT puede utilizarse desde el navegador y desde el móvil, pero para nuestro proyecto utilizaremos preferentemente la **aplicación de escritorio de ChatGPT**. Nos interesa poder trabajar desde el ordenador con conversaciones, documentos, imágenes y otros materiales en un mismo entorno y, sobre todo, **que la información quede almacenada localmente, por seguridad y porque es un objetivo fundamental del proyecto**.

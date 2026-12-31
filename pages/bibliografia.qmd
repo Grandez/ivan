@@ -5,8 +5,7 @@ lang: es
 date: "2026-12-30"
 format:
   html:
-    toc: true
-    toc-depth: 2
+    toc: false
 ---
 
 ## Nota de presentación

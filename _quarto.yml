@@ -43,7 +43,7 @@ format:
       - cosmo
       - resources/css/iasi.scss
     css: styles.css
-    toc: true
+    toc: false
     smooth-scroll: true
     include-in-header: resources/html/access-head.html
     include-before-body:

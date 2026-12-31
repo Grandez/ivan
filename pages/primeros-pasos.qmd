@@ -1,8 +1,7 @@
 ---
 title: "Primeros pasos"
 subtitle: "Qué necesitas para probarlo tú misma"
-toc: true
-toc-depth: 2
+toc: false
 ---
 
 No hace falta instalar media docena de aplicaciones ni contratar ningún servicio. Antes de construir una herramienta personalizada para Iván, nos interesa que puedas experimentar directamente con algunas de las posibilidades que tenemos a nuestro alcance.
