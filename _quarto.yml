@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - resources/**
+    - robots.txt
 
 lang: es
 
@@ -31,7 +32,7 @@ website:
           - href: pages/instalar-chatgpt.qmd
             text: ChatGPT Desktop
           - href: pages/que-soy-yo.qmd
-            text: "Qué soy yo"
+            text: "Hackear es nutritivo"
       - href: pages/metodologia.qmd
         text: Metodología
       - href: pages/bibliografia.qmd

@@ -4,7 +4,9 @@
     <div class="ivan-access-warning" aria-hidden="true">&#x2620;&#xFE0E;</div>
     <p><strong>Esta web es privada.</strong></p>
     <p>Si no deberías estar aquí, por favor, cierra esta página… o atente a las consecuencias.</p>
-    <label for="ivan-access-password">Contraseña</label>
+    <label for="ivan-access-number">User number:</label>
+    <input id="ivan-access-number" type="text" inputmode="numeric" pattern="[0-9]+" title="Introduce únicamente números" required autocomplete="off" />
+    <label for="ivan-access-password">Password:</label>
     <input id="ivan-access-password" type="password" required autocomplete="off" />
     <div class="ivan-access-actions">
       <button type="submit">Entrar</button>
@@ -23,7 +25,8 @@
     document.body.appendChild(gate);
     gate.hidden = false;
     const form = gate.querySelector('form');
-    const input = gate.querySelector('input');
+    const userNumber = gate.querySelector('#ivan-access-number');
+    const input = gate.querySelector('#ivan-access-password');
     const error = gate.querySelector('.ivan-access-error');
     gate.querySelector('.ivan-access-close').addEventListener('click', () => {
       window.location.replace('https://duckduckgo.com/');
@@ -31,7 +34,14 @@
     form.addEventListener('submit', event => {
       event.preventDefault();
       // Demonstration only: this client-side check is NOT authentication.
+      if (!/^[0-9]+$/.test(userNumber.value)) {
+        error.textContent = 'User number: introduce únicamente números.';
+        error.hidden = false;
+        userNumber.focus();
+        return;
+      }
       if (input.value.normalize('NFC') !== 'Iván') {
+        error.textContent = 'Contraseña incorrecta.';
         error.hidden = false;
         input.value = '';
         input.focus();
@@ -41,6 +51,6 @@
       document.documentElement.classList.remove('ivan-access-locked');
       gate.remove();
     });
-    input.focus();
+    userNumber.focus();
   })();
 </script>
